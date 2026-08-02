@@ -172,11 +172,22 @@
       min-height: 80vh;
     }
 
-    .landing img {
-      max-width: 300px;
+    .crop-logo {
+      width: 288px;
+      height: 250px;
+      overflow: hidden;
       border-radius: 12px;
       box-shadow: 0 8px 32px rgba(0,0,0,0.4);
       margin-bottom: 20px;
+      background: #000;
+    }
+
+    .crop-logo img {
+      display: block;
+      width: 360px;
+      height: 500px;
+      max-width: none;
+      margin: -100px 0 0 -36px;
     }
 
     .landing h1 {
@@ -270,7 +281,9 @@
 
 <div id="page1" class="page active">
   <div class="landing">
-    <img src="Anupriya.jpeg" alt="Anupriya">
+    <div class="crop-logo">
+      <img src="Anupriya.jpeg" alt="Anupriya">
+    </div>
     <h1>Thank You for Your Charity</h1>
     <div class="slogan">Your generosity brings hope and smiles!</div>
     <div>
